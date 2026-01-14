@@ -1,0 +1,87 @@
+.stats-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.stat-row {
+  margin-bottom: 20px;
+}
+
+.stat-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.emoji {
+  font-size: 24px;
+  margin-right: 10px;
+}
+
+.label {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.icon {
+  font-size: 20px;
+  margin-right: 10px;
+  width: 24px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 20px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 10px;
+}
+
+.progress {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.percentage {
+  min-width: 45px;
+  text-align: right;
+}
+
+.stats-footer {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.stats-button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.votes {
+  background-color: #FFB800;
+  color: white;
+}
+
+.comments {
+  background-color: #FFB800;
+  color: white;
+}
+
+.export {
+  background-color: #000;
+  color: white;
+} 

@@ -1,0 +1,140 @@
+.feedback-container {
+  max-width: 390px;
+  margin: 0 auto;
+  padding: 20px;
+  background: white;
+  border-radius: 40px;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.machine-info {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.machine-id {
+  background: #fbc02d;
+  color: white;
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.company-name {
+  font-size: 12px;
+  color: #fbc02d;
+  margin-top: 5px;
+}
+
+.floor {
+  font-size: 12px;
+  color: #fbc02d;
+}
+
+.logo {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 100px;
+}
+
+.feedback-question {
+  text-align: center;
+  font-size: 18px;
+  margin: 30px 0;
+}
+
+.brand-text {
+  color: #fbc02d;
+}
+
+.mood-selection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.mood-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.emoji {
+  font-size: 24px;
+  margin: 5px 0;
+}
+
+.beverage-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comments-section {
+  margin: 20px 0;
+}
+
+.comments-section textarea {
+  width: 100%;
+  height: 100px;
+  border: 1px dashed #fbc02d;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+.user-info input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: none;
+  border-bottom: 1px solid #ccc;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  background: #fbc02d;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  margin: 20px 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-button {
+  width: 100%;
+  padding: 12px;
+  background: #fbc02d;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  margin-top: auto;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.website-link {
+  text-align: center;
+  color: #666;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+} 

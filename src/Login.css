@@ -1,0 +1,131 @@
+/* Login.css */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+  }
+  
+  .login-box {
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    width: 300px;
+  }
+  
+  .logo img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+  }
+  
+  h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  
+  .login-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+  }
+  
+  .login-form button {
+    width: 90%;
+    padding: 10px;
+    background-color: #fbc02d;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+  
+  .login-form button:hover {
+    background-color: #ffca28;
+  }
+  
+  .separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 15px 0;
+  }
+  
+  .separator span {
+    color: #666;
+    padding: 0 10px;
+    font-weight: bold;
+  }
+  
+  .separator::before,
+  .separator::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .create-account-btn {
+    background-color: #fbc02d !important;
+    margin-top: 0 !important;
+  }
+  
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .login-form input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+  }
+  
+  .error-message {
+    color: #f44336;
+    text-align: center;
+    margin: 10px 0;
+    padding: 8px;
+    font-size: 14px;
+    width: 90%;
+    background-color: #ffebee;
+    border-radius: 4px;
+    border: 1px solid #ffcdd2;
+  }
+  
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+    20%, 40%, 60%, 80% { transform: translateX(5px); }
+  }
+  
+  .error-message {
+    animation: shake 0.6s ease-in-out;
+  }
+  
+  .login-form input.error {
+    border-color: #f44336;
+  }
+  
+  .login-form input:focus {
+    outline: none;
+    border-color: #fbc02d;
+    box-shadow: 0 0 0 2px rgba(251, 192, 45, 0.2);
+  }
+  

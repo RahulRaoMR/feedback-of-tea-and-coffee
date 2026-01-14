@@ -1,0 +1,121 @@
+.phone-container {
+  width: 100%;
+  max-width: 390px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 40px;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.report-screen {
+  padding: 20px;
+}
+
+.logo h1 {
+  color: #fbc02d;
+  font-size: 24px;
+  margin-bottom: 30px;
+  font-weight: normal;
+}
+
+.mood-section {
+  margin-bottom: 30px;
+}
+
+.mood-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.emoji {
+  font-size: 24px;
+  margin-right: 10px;
+}
+
+.mood-text {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.beverage-stats {
+  margin-left: 34px;
+}
+
+.stat-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.beverage-icon {
+  font-size: 20px;
+  margin-right: 10px;
+  width: 24px;
+}
+
+.progress-bar {
+  flex-grow: 1;
+  height: 20px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  margin-right: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.percentage {
+  min-width: 45px;
+  text-align: right;
+}
+
+.report-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 10px;
+}
+
+.footer-button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.votes {
+  background-color: #fbc02d;
+  color: white;
+}
+
+.comments {
+  background-color: #fbc02d;
+  color: white;
+}
+
+.export {
+  background-color: #333;
+  color: white;
+}
+
+.back-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #fbc02d;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.back-button:hover {
+  background-color: #faa000;
+} 

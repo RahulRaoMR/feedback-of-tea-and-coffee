@@ -1,0 +1,108 @@
+.reports-container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  background: white;
+}
+
+.mood-section {
+  margin-bottom: 30px;
+}
+
+.mood-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.emoji {
+  font-size: 24px;
+}
+
+.mood-label {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.stat-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.beverage-icon {
+  font-size: 20px;
+  width: 30px;
+}
+
+.progress-container {
+  flex-grow: 1;
+  height: 20px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.progress-bar.happy {
+  background-color: #FFB800;
+}
+
+.progress-bar.unhappy {
+  background-color: #000;
+}
+
+.percentage {
+  min-width: 45px;
+  font-weight: 500;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stats-pills {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.stat-pill {
+  background-color: #FFB800;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.export-btn {
+  background-color: #000;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.back-btn {
+  background-color: #FFB800;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.back-btn:hover,
+.export-btn:hover {
+  opacity: 0.9;
+} 
